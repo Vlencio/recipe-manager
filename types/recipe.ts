@@ -2,7 +2,7 @@ export type Recipe = {
   id: number;
   name: string;
   prepTime: number; // In Minutes
-  stepByStep: string;
+  setps: string;
   ingredients: string[];
   image: File | null;
 };
